@@ -1,4 +1,4 @@
-# MCU Data Logger — ATmega328P + RTC + External dual EEPROM
+# MCU Data Logger — ATmega328P + RTC + External dual EEPROM ( 2 layer board)
 
 # Features
 
@@ -13,6 +13,7 @@
 - Compact 2-Layer PCB
 - GPIO Breakout Header
 - RTC Backup Support
+
 
 # Hardware Overview
 
